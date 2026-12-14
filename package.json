@@ -1,0 +1,7 @@
+{
+  "name": "owlets-deploy-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Owlets server dashboard end-to-end test: logs a line every 10 s.",
+  "scripts": { "start": "node index.js" }
+}
